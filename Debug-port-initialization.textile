@@ -1,1 +1,2 @@
-Merge gnssapp.c to 'SDK project root'/sta8090/gpsapp/
+git clone https://github.com/allystar4gnss/gpsapp.git
+cp gpsapp/gnssapp.c to 'SDK project root'/sta8090/gpsapp/
