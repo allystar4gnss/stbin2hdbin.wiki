@@ -1,0 +1,15 @@
+600 -> 0001030e
+602 -> CAN bus speed ???
+603 -> 1
+604 -> 1
+605 -> 20
+606 -> 7ff
+634 -> 00ff0301
+
+Up to you to set CAN bus speed in CDB602 using the following values :
+0x0 - 50kbps
+0x1 - 100kbps
+0x2 - 125kbps
+0x3 - 250kbps
+0x4 - 500kbps
+0x5 - 1Mbps
