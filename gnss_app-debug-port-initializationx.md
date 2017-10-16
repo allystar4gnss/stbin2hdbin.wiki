@@ -1,1 +1,0 @@
-Merge gnss_app.c to <SDK Root>/sta8090/gpsapp/
