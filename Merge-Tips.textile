@@ -1,2 +1,0 @@
-cp stbin to <SDK project root>/modules
-cp buildtools/*.mk to <SDK project root>/build/eclipse/prj/build/
