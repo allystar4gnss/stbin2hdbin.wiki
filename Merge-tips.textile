@@ -1,5 +1,5 @@
 git clone https://github.com/allystar4gnss/stbin2hdbin.git stbin
 cp stbin to 'SDK project root'/modules/
 
-
+git clone https://github.com/allystar4gnss/buildtool.git
 cp buildtools/*.mk to 'SDK project root'/build/eclipse/prj/build/
