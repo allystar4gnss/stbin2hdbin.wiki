@@ -1,0 +1,10 @@
+634 -> 03ff1001
+
+03ff Bit Mask for 10 bit
+00ff Bit Mask for  8 bit
+
+In 1001, there are 2 parts: 
+- 01 is the object ID matching with the CAN message set before (CDB604 in the current config).
+- 10 is the MSB and LSB bytes number of odo counter. Here it means MSB is byte 1 and LSB is byte 0 (bit mask 03ff is applied on these 2 bytes)
+
+As example, if data was located in bytes 2 and 3 on 12 bits, it would be : 634 -> 0fff3201
