@@ -3,3 +3,11 @@ cp stbin to 'SDK project root'/modules/
 
 git clone https://github.com/allystar4gnss/buildtool.git
 cp buildtools/*.mk to 'SDK project root'/build/eclipse/prj/build/
+
+***
+In file soc_sqi_sqi.mk
+-Link pre-built STBIN lib 
+PROJ_OPT_FEATURES     :=  SBAS DRAW TCXO_48 FWUPG STBIN RTCM
+
+-Link compile source code STBIN (differential GPS is disabled by default)
+PROJ_OPT_FEATURES     :=  SBAS DRAW TCXO_48 FWUPG STBIN
